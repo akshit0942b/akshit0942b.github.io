@@ -1,0 +1,6 @@
+@inproceedings{lastname2026paperone,
+  title     = {Title of Your Paper},
+  author    = {Your Name and Co-Author One and Co-Author Two},
+  booktitle = {Conference Name (ABBR)},
+  year      = {2026}
+}
