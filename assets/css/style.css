@@ -2,3 +2,10 @@
 
 /* 3-item nav: keep on one line in the 232px sidebar */
 .page-nav{font-size:0.85rem;white-space:nowrap}
+
+/* ===== SITE SCALE =====
+   The original theme is small (16px Crimson Pro). This enlarges the whole page,
+   the same as browser zoom. Change 1.25 to taste (1 = original size). */
+@media screen and (min-width: 961px) { html { zoom: 1.25; } }
+/* Phones / narrow windows: larger body text instead of zoom */
+@media screen and (max-width: 960px) { body { font-size: 18px; } }
